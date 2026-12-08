@@ -1,0 +1,8 @@
+{
+  "name": "karir cocok buat kamu",
+  "description": "Game simulasi minimarket 3D isometrik portrait 9:16 interaktif untuk TikTok Live Studio menggunakan Three.js dan TikTok-Live-Connector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
